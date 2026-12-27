@@ -32,7 +32,7 @@ MPC OS 3.x only. Not supported: M4A/AAC, Opus, protected files.
 
 ## What it writes
 - A `Molette` folder at the top of the drive: index, favourites, play counts, look.
-- Inside its own folder: the cover images it draws.
+- Inside its own folder: the cover images it draws. `apercus.bin` holds the small colour previews of those covers; it is not a sample or a ROM.
 - While music plays, colour messages to the device's internal MIDI port, to light the pads. Akai does not document this. Visuals > Pad lights turns it off; changing pad bank brings the usual colours back.
 
 No network, no root, nothing in the MPC's own settings.
