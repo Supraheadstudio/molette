@@ -1,0 +1,18 @@
+{
+  "name": "Molette",
+  "manufacturer": "White Ritual",
+  "version": "1.3.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "WrMo",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Player",
+  "file32": "VST/molette-arm32.so",
+  "file64": "VST/molette-arm64.so",
+  "description": "Click-wheel music player: plays the MP3, FLAC, WAV, AIFF and Ogg files on your drives.",
+  "author": "White Ritual",
+  "url": "https://github.com/Supraheadstudio/molette",
+  "license": "MIT"
+}
