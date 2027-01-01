@@ -48,7 +48,9 @@ python3 tools/build.py plugins/Molette
 ## Who made this
 Ricardo, from the darkwave band White Ritual (Strasbourg, France). One of our songs, "Blue Shadow", is inside so the player isn't empty the first time you open it: it is our own recording, and you can delete it.
 
-If you like it, [come and say hello](https://www.whiteritual.fr/links/).
+If you like it, [come and say hello](https://www.whiteritual.fr/links/) or [buy us a coffee](https://buymeacoffee.com/whiteritual).
+
+Our other MPC plugins: [NOCT-SYNTH](https://github.com/Supraheadstudio/noct-synth), a synth, and [Molette DJ](https://github.com/Supraheadstudio/molette-dj), two decks. All of them: https://www.whiteritual.fr/software/
 
 ## Licence
 Code: MIT. Third-party parts, with thanks to GreasyCratez, Emilie Gillet (Mutable Instruments), Jordan Berg (butterchurn), David Reid and Sean Barrett: [LICENCES-TIERS.txt](LICENCES-TIERS.txt).
